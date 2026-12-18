@@ -1,0 +1,9 @@
+GRAMEDIA GUI - APLIKASI DESKTOP LOKAL
+
+1. Buka PowerShell di folder aplikasi.
+2. Instal dependensi: py -m pip install PySide6
+3. Jalankan: py gramedia_gui.py
+
+Aplikasi ini dibuat dengan Python + PySide6. Tidak membuka website Gramedia.
+Katalog dan harga adalah data contoh/simulasi untuk praktik. Keranjang dan checkout
+bekerja secara lokal, bukan transaksi resmi Gramedia.
